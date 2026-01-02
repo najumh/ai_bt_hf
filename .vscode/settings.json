@@ -1,0 +1,21 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/Users/najum/esp/v5.5.1/esp-idf",
+  "idf.pythonInstallPath": "/Users/najum/.espressif/python_env/idf5.5_py3.9_env/bin/python",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.port": "/dev/tty.usbserial-11220",
+  "idf.toolsPath": "/Users/najum/.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "clangd.path": "/Users/najum/.espressif/tools/esp-clang/esp-19.1.2_20250312/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/Users/najum/code/esp32/bt_hf_sample/build"
+  ],
+  "idf.flashType": "UART",
+  "idf.monitorPort": "/dev/tty.usbserial-11220"
+}
